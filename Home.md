@@ -9,12 +9,12 @@ As a Continuous Integration tool, Jenkins allows seamless, ongoing development
 Jenkins is one of the top DevOps tools because it is free, open-source and modular, and can integrate with pretty much every other DevOps tool out there. There are over a thousand plugins that you can use to extend Jenkins’ capabilities and make it more user-specific. 
 
 Jenkins offers many attractive features for developers:
-1. Easy Installation
-2. Easy Configuration
-3. Available Plugins
-4. Extensible
-5. Easy Distribution
-6. Free Open Source
+* Easy Installation
+* Easy Configuration
+* Available Plugins
+* Extensible
+* Easy Distribution
+* Free Open Source
 
 # Where Jenkins?
 
