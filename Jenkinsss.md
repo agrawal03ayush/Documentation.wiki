@@ -1,3 +1,5 @@
+ 
+
 # Different Types of Jenkins CI/CD pipeline
 ### 1. Freestyle 
 These projects are meant to orchestrate simple jobs for a project.
