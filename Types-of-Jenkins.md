@@ -15,3 +15,5 @@ Pipeline project is better either to setup a CD pipeline or to define the deploy
        stage('Test'){
             echo 'this is test stage'
           }
+**2. Declarative Pipeline:** It follows a relatively newer syntax. declarative way is designed to make it easier to develop and maintain your code by providing a more meaningful syntax
+
