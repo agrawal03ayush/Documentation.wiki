@@ -47,7 +47,7 @@ Step 4: Create job in Jenkins and configure as below image:
 Step 5: Make some changes to repository and do commit.
 ![ct4](https://user-images.githubusercontent.com/124283814/231119705-90e48e4c-9cb6-49d4-8e1d-17a97c53fcbc.PNG)
 
-Step 6: build will automatically start once you do commit.
+Step 6: build will start automatically once you do commit.
 ![ct](https://user-images.githubusercontent.com/124283814/231120523-069cef13-b516-4978-b0d7-df6b6b623243.PNG)
 ![ct5](https://user-images.githubusercontent.com/124283814/231120862-2d745837-2db0-4267-82a2-81bfd5b69f66.PNG)
 
