@@ -135,23 +135,28 @@ Step 5: it will build automatically
 In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
 
 Step 1: install Plugin
+
 ![image](https://user-images.githubusercontent.com/124283814/231137601-94ac831b-2b08-4fd5-a32e-dc97ce868297.png)
 
 
 Step 2: Configure System
+
 ![image](https://user-images.githubusercontent.com/124283814/231137666-e9acb9a6-c2f3-40b2-8712-815bd695e95f.png)
 
 
 Step 3: create a job and Configure it 
+
 ![image](https://user-images.githubusercontent.com/124283814/231137711-bfdfebb6-0069-4406-b89b-ee67506e812c.png)
 
 ![image](https://user-images.githubusercontent.com/124283814/231137749-d987a6d0-8acf-497f-8e19-e458d9392028.png)
 
 
 Step 4: create another branch and send pull request 
+
 ![image](https://user-images.githubusercontent.com/124283814/231137929-578c1949-b693-4fbf-a949-3d13c3e0486c.png)
 
 Step 5: results
+
 ![image](https://user-images.githubusercontent.com/124283814/231138071-e9a73259-08e2-41f2-b5c7-8524451bf74c.png)
 
 
