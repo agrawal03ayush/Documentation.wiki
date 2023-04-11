@@ -114,14 +114,17 @@ Step 2: create repository in github
 ![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
 Step 3: create job and configure
+
 ![image](https://user-images.githubusercontent.com/124283814/231137002-2928bcbd-383a-4885-9ce7-488ee99b3c71.png)
 
 
 Step 4: do commit changes
+
 ![image](https://user-images.githubusercontent.com/124283814/231137096-a10d0189-ef0a-4ed8-809b-56c54dadec9a.png)
 
 
 Step 5: it will build automatically
+
 ![image](https://user-images.githubusercontent.com/124283814/231137269-69186397-f285-4211-aea1-aae2da300a76.png)
 
 ![image](https://user-images.githubusercontent.com/124283814/231137300-1cad9b66-e426-4509-9d78-0ba63f167e5d.png)
