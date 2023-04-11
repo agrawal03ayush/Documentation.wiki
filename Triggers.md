@@ -53,4 +53,8 @@ Step 6: build will start automatically once you do commit.
 
 
 
+## Pull Request Based Triggers
+In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
+
+Step 1:
 
