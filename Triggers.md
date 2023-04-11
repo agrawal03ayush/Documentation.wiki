@@ -77,3 +77,7 @@ In Jenkins, a commit based trigger is a type of build trigger that allows Jenkin
 
 To do Commit based triggers we need 
 ![ct1](https://user-images.githubusercontent.com/124283814/231080619-c8b0c02a-cc6c-4c2b-84df-5fabed56f61a.PNG)
+![ct2](https://user-images.githubusercontent.com/124283814/231126793-f1e00db2-a0ab-4504-9d72-61195568a061.PNG)
+![ct3](https://user-images.githubusercontent.com/124283814/231126840-2eaa270c-67af-4c2c-9af1-7ec106102c11.PNG)
+![ct4](https://user-images.githubusercontent.com/124283814/231126881-adce820e-2ab4-49d1-a9f4-bcc83bc6c8e8.PNG)
+![ct5](https://user-images.githubusercontent.com/124283814/231126910-cfed47b5-ca4c-4c75-9f3f-35b376dbb2d6.PNG)
