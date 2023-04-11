@@ -75,9 +75,20 @@ be executed when any code changes will be detected during that time duration.
 ## Commit based Triggers
 In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repository.
 
-To do Commit based triggers we need 
+Step 1: install **GitHub Integration Plugin**
 ![ct1](https://user-images.githubusercontent.com/124283814/231080619-c8b0c02a-cc6c-4c2b-84df-5fabed56f61a.PNG)
+
+Step 2:
 ![ct2](https://user-images.githubusercontent.com/124283814/231126793-f1e00db2-a0ab-4504-9d72-61195568a061.PNG)
+
+Step 3:
 ![ct3](https://user-images.githubusercontent.com/124283814/231126840-2eaa270c-67af-4c2c-9af1-7ec106102c11.PNG)
+
+Step 4:
 ![ct4](https://user-images.githubusercontent.com/124283814/231126881-adce820e-2ab4-49d1-a9f4-bcc83bc6c8e8.PNG)
+
+Step 5:
 ![ct5](https://user-images.githubusercontent.com/124283814/231126910-cfed47b5-ca4c-4c75-9f3f-35b376dbb2d6.PNG)
+![ct](https://user-images.githubusercontent.com/124283814/231127847-71f50000-99ce-4a1e-8f16-f1bb07f42cdb.PNG)
+
+
