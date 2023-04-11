@@ -105,27 +105,27 @@ plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which wil
 ## Commit based Triggers
 In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repository.
 
-follow the below step to configure your Jenkins
+follow the below steps to configure your Jenkins
  
-Step 1: install **GitHub Integration Plugin**
+**Step 1:** install **GitHub Integration Plugin**
 
 ![image](https://user-images.githubusercontent.com/124283814/231136784-f866a68a-ce64-480f-8edc-a4ef89b338ed.png)
 
-Step 2: create repository in github
+**Step 2:** create repository in GitHub and add files in it.
 
 ![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
-Step 3: create job and configure
+**Step 3:** create job and configure like below image.
 
 ![image](https://user-images.githubusercontent.com/124283814/231137002-2928bcbd-383a-4885-9ce7-488ee99b3c71.png)
 
 
-Step 4: do commit changes
+**Step 4:** change some code in the file and do commit changes.
 
 ![image](https://user-images.githubusercontent.com/124283814/231137096-a10d0189-ef0a-4ed8-809b-56c54dadec9a.png)
 
 
-Step 5: it will build automatically
+**Step 5:** job will be build automatically once you  do commit.
 
 ![image](https://user-images.githubusercontent.com/124283814/231137269-69186397-f285-4211-aea1-aae2da300a76.png)
 
@@ -136,28 +136,30 @@ Step 5: it will build automatically
 ## Pull Request Based Triggers
 In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
 
-Step 1: install Plugin
+**Step 1:** install **GitHub Pull Request Builder Plugin**
 
 ![image](https://user-images.githubusercontent.com/124283814/231137601-94ac831b-2b08-4fd5-a32e-dc97ce868297.png)
 
 
-Step 2: Configure System
+**Step 2:** Go to Manage Jenkins > Configure System > search for GitHub Pull request Builder and do configuration like below image
 
 ![image](https://user-images.githubusercontent.com/124283814/231137666-e9acb9a6-c2f3-40b2-8712-815bd695e95f.png)
 
 
-Step 3: create a job and Configure it 
+**Step 3:** create a job and in Configuration select GitHub Project and give project URL and in SCM select Git and do configuration like image below
 
 ![image](https://user-images.githubusercontent.com/124283814/231137711-bfdfebb6-0069-4406-b89b-ee67506e812c.png)
+
+In build trigger section, select GitHub pull request builder and give user name and URL.
 
 ![image](https://user-images.githubusercontent.com/124283814/231137749-d987a6d0-8acf-497f-8e19-e458d9392028.png)
 
 
-Step 4: create another branch and send pull request 
+**Step 4:** create another branch and send pull request.
 
 ![image](https://user-images.githubusercontent.com/124283814/231137929-578c1949-b693-4fbf-a949-3d13c3e0486c.png)
 
-Step 5: results
+**Step 5:** after creating pull request it will build automatically.
 
 ![image](https://user-images.githubusercontent.com/124283814/231138071-e9a73259-08e2-41f2-b5c7-8524451bf74c.png)
 
