@@ -104,8 +104,8 @@ plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which wil
 
 ## Commit based Triggers
 In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repository.
-
 Step 1: install **GitHub Integration Plugin**
+
 ![image](https://user-images.githubusercontent.com/124283814/231136784-f866a68a-ce64-480f-8edc-a4ef89b338ed.png)
 
 
