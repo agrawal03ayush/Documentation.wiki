@@ -64,7 +64,35 @@ be executed when any code changes will be detected during that time duration.
 ### 5)GitHub hook trigger for GITScm polling
 
 
+## Jenkins pipeline email notification:
 
+How to integrate email notifications?
+ 
+* Default Email Notifier
+
+* Email Extension Plugin
+
+1)Default Email Notifier:
+
+Follow the below steps to configure SMTP in your Jenkins instance.
+
+Go to manage Jenkins > configure systems
+
+![image](https://user-images.githubusercontent.com/128334064/231131333-ae3645fc-0c00-4f61-bd5c-0992ce6cd373.png)
+
+Scroll down and search for 'E-mail Notification'
+
+![image](https://user-images.githubusercontent.com/128334064/231131580-4da82653-45fa-4ab3-8276-214b24404fd3.png)
+
+SMTP host and port should be:
+
+host:smtp.gmail.com
+
+port: 465
+
+Provide username and password in authentication block and check the Use SSL button
+
+After all the above steps click the option test configuration by sending test-email and now you will get the email which you mentioned.
 
 
 
