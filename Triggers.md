@@ -85,10 +85,12 @@ Step 3:
 ![image](https://user-images.githubusercontent.com/124283814/231129408-1a5791cc-6135-4c35-81ec-3df8983dfd2a.png)
 
 Step 4:
-![ct4](https://user-images.githubusercontent.com/124283814/231126881-adce820e-2ab4-49d1-a9f4-bcc83bc6c8e8.PNG)
+![image](https://user-images.githubusercontent.com/124283814/231130191-6fa7b2ac-f325-4397-89e7-cf1acad81bf3.png)
+
 
 Step 5:
-![ct5](https://user-images.githubusercontent.com/124283814/231126910-cfed47b5-ca4c-4c75-9f3f-35b376dbb2d6.PNG)
+![image](https://user-images.githubusercontent.com/124283814/231130477-9c68b5e8-8326-4a7f-bcb7-309322c1c16c.png)
+
 ![image](https://user-images.githubusercontent.com/124283814/231128800-29e4fe3e-382a-48d9-8bc1-c9b94390b644.png)
 
 
