@@ -182,3 +182,10 @@ A Slave is a Java executable that runs on a remote machine. Following are the ch
 * Slaves can run on a variety of operating systems.
 * The job of a Slave is to do as they are told to, which involves executing build jobs dispatched by the Master.
 * You can configure a project to always run on a particular Slave machine, or a particular type of Slave machine, or simply let Jenkins pick the next available Slave.
+
+Step 1: Setup new EC2 instance for slave
+Step 2. Create Jenkins user and Install Java, Maven in Slave node
+Step 3. upload public keys from master to slave node.
+Step 4. verify SSH connection from master to slave
+Step 5. Register slave node in Jenkins master
+Step 6. Run build jobs in Jenkins slave
