@@ -20,12 +20,8 @@ You’ll need to provide an authorization token in the form of a string so that 
 
 predefined URL to trigger build remotely: 
 
-JENKINS_URL/job/JobName/build?token=TOKEN_NAME
+![image](https://user-images.githubusercontent.com/128334064/231080341-a8562d63-e535-439b-a618-77c20f2f7269.png)
 
-JENKINS_URL: the IP and PORT which the Jenkins server is running
-TOKEN_NAME: You have provided while selecting this build trigger.
-//Example:
-http://e330c73d.ngrok.io/job/test/build?token=12345
 
 
 
