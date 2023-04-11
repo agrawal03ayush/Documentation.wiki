@@ -106,22 +106,25 @@ plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which wil
 In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repository.
 
 Step 1: install **GitHub Integration Plugin**
-![image](https://user-images.githubusercontent.com/124283814/231129040-01f0b684-b873-464a-8ef0-e80ea87334dd.png)
-
-Step 2:
-![image](https://user-images.githubusercontent.com/124283814/231128355-a66c54ee-dc70-4fcb-a533-a1d2e0552642.png)
-
-Step 3:
-![image](https://user-images.githubusercontent.com/124283814/231129408-1a5791cc-6135-4c35-81ec-3df8983dfd2a.png)
-
-Step 4:
-![image](https://user-images.githubusercontent.com/124283814/231130191-6fa7b2ac-f325-4397-89e7-cf1acad81bf3.png)
+![image](https://user-images.githubusercontent.com/124283814/231136784-f866a68a-ce64-480f-8edc-a4ef89b338ed.png)
 
 
-Step 5:
-![image](https://user-images.githubusercontent.com/124283814/231130477-9c68b5e8-8326-4a7f-bcb7-309322c1c16c.png)
+Step 2: create repository in github
+![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
-![image](https://user-images.githubusercontent.com/124283814/231128800-29e4fe3e-382a-48d9-8bc1-c9b94390b644.png)
+Step 3: create job and configure
+![image](https://user-images.githubusercontent.com/124283814/231137002-2928bcbd-383a-4885-9ce7-488ee99b3c71.png)
+
+Step 4: do commit changes
+![image](https://user-images.githubusercontent.com/124283814/231137096-a10d0189-ef0a-4ed8-809b-56c54dadec9a.png)
+
+
+Step 5: it will build automatically
+![image](https://user-images.githubusercontent.com/124283814/231137269-69186397-f285-4211-aea1-aae2da300a76.png)
+
+![image](https://user-images.githubusercontent.com/124283814/231137300-1cad9b66-e426-4509-9d78-0ba63f167e5d.png)
+
+
 
 ## Pull Request Based Triggers
 In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
