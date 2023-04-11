@@ -12,7 +12,7 @@ These are the most common Jenkins build triggers:
 
 * GitHub hook trigger for GITScm polling
 
-### 1)Trigger Build Remotely
+### Trigger Build Remotely
 
 If you want to trigger your project built from anywhere anytime then you should select Trigger builds remotely option from the build triggers.
 
@@ -24,7 +24,7 @@ predefined URL to trigger build remotely:
 
 Examples:
 
-### 2)Build after other projects are built:
+### Build after other projects are built:
 
 A new build will be triggered for this project just after other builds are finished.
 
@@ -36,7 +36,7 @@ There are three options under this,
 
 3. Trigger even if the build fails
 
-### 3)Build periodically:
+### Build periodically:
 
 In the build periodically option, we need to give a proper format of time during which we need to build our job.
 
@@ -55,13 +55,13 @@ MONTH	The month (1–12)
 DOW	The day of the week (0–7) where 0 and 7 are Sunday.
 
 
-### 4)Poll SCM:
+### Poll SCM:
 
 Poll SCM option is almost similar to the build periodically option. Here also, we can give the timer but the difference is that build will only 
 
 be executed when any code changes will be detected during that time duration.
 
-### 5)GitHub hook trigger for GITScm polling
+### GitHub hook trigger for GITScm polling
 
 
 ## Jenkins pipeline email notification:
@@ -72,7 +72,7 @@ How to integrate email notifications?
 
 * Email Extension Plugin
 
-1)Default Email Notifier:
+### Default Email Notifier:
 
 Follow the below steps to configure SMTP in your Jenkins instance.
 
@@ -94,7 +94,7 @@ Provide username and password in authentication block and check the Use SSL butt
 
 After all the above steps click the option test configuration by sending test-email and now you will get the email which you mentioned.
 
-2)Email Extension Plugin
+### Email Extension Plugin
 
 plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which will help you to send emails via Jenkins.
 
