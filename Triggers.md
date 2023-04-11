@@ -109,10 +109,9 @@ Step 1: install **GitHub Integration Plugin**
 
 ![image](https://user-images.githubusercontent.com/124283814/231136784-f866a68a-ce64-480f-8edc-a4ef89b338ed.png)
 
-
 Step 2: create repository in github
-![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
+![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
 Step 3: create job and configure
 ![image](https://user-images.githubusercontent.com/124283814/231137002-2928bcbd-383a-4885-9ce7-488ee99b3c71.png)
