@@ -1,6 +1,6 @@
  
 
-# Different Types of Jenkins CI/CD pipeline
+## Different Types of Jenkins CI/CD pipeline
 ### 1. Freestyle 
 These projects are meant to orchestrate simple jobs for a project.
 ### 2. Pipeline
@@ -18,6 +18,11 @@ Pipeline project is better either to setup a CD pipeline or to define the deploy
 **2. Declarative Pipeline:** It follows a relatively newer syntax. declarative way is designed to make it easier to develop and maintain your code by providing a more meaningful syntax.
        
 ![dp1](https://user-images.githubusercontent.com/124283814/230871939-f5f3afe2-052c-4280-8622-0dc4b9c43a6a.PNG)
+
+## Jenkins_Home Directory
+The Jenkins home directory contains all the details of your Jenkins server configuration, details that you configure in the Manage Jenkins screen. These configuration details are stored in the form of a set of XML files. also it contains plugins, job details, updates.
+
+
 
 
 
