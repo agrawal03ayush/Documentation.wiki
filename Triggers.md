@@ -90,11 +90,13 @@ host:smtp.gmail.com
 
 port: 465
 
-Provide username and password in authentication block and check the Use SSL button
+Provide username and password in authentication block and check the Use SSL button.
 
 After all the above steps click the option test configuration by sending test-email and now you will get the email which you mentioned.
 
+2)Email Extension Plugin
 
+plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which will help you to send emails via Jenkins.
 
 
 
