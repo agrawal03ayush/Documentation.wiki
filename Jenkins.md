@@ -15,13 +15,16 @@ Pipeline project is better either to setup a CD pipeline or to define the deploy
 ![image](https://user-images.githubusercontent.com/124283814/231182459-869205c5-23c2-4abd-8764-77fde5b64d19.png)
 
 
-
 **2. Declarative Pipeline:** It follows a relatively newer syntax. declarative way is designed to make it easier to develop and maintain your code by providing a more meaningful syntax.
        
 ![image](https://user-images.githubusercontent.com/124283814/231182868-e9e84436-fb59-4970-a2d2-c0d6e7eff21a.png)
 
 ## Jenkins_Home Directory
 The Jenkins home directory contains all the details of your Jenkins server configuration, details that you configure in the Manage Jenkins screen. These configuration details are stored in the form of a set of XML files. also it contains plugins, job details, updates.
+
+![image](https://user-images.githubusercontent.com/124283814/231183698-d5c2a051-8e73-4ba2-ab8c-e73dc1d53668.png)
+
+
 
 
 
