@@ -1,6 +1,11 @@
+###Jenkins Build Triggers:
+These are the most common Jenkins build triggers:
 
-
-
+Trigger builds remotely
+Build after other projects are built
+Build periodically
+GitHub hook trigger for GITScm polling
+Poll SCM
 
 
 
