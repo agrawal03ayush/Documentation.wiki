@@ -39,7 +39,7 @@ Step 1: We need to install **GitHub integration plugin**
 Step 2: Create a repository in your GitHub account.
 ![ct2](https://user-images.githubusercontent.com/124283814/231116677-19686241-b00e-4cc5-974f-080f0f08497e.PNG)
 
-step 3: Create webhook using Jenkins URL.
+Step 3: Create webhook using Jenkins URL.
 
 Step 4: Create job in Jenkins and configure as below image:
 ![ct3](https://user-images.githubusercontent.com/124283814/231118137-37826daa-a7c6-47f3-b587-048461bee4ba.PNG)
@@ -57,4 +57,19 @@ Step 6: build will start automatically once you do commit.
 In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
 
 Step 1:
+![prt1](https://user-images.githubusercontent.com/124283814/231123289-78f5a684-5a88-40a6-838a-530b410ff3dc.PNG)
+
+Step 2:
+![prt6](https://user-images.githubusercontent.com/124283814/231124117-48161503-a524-4c6f-8116-46690dc72e94.PNG)
+
+Step 3: 
+![prt4](https://user-images.githubusercontent.com/124283814/231124414-8f83eb70-431c-4025-bc93-8622aef55c2b.PNG)
+![prt5](https://user-images.githubusercontent.com/124283814/231124467-77d3a0d7-4fa6-496c-bd73-9d5f465ecc42.PNG)
+
+Step 4:
+![prt9](https://user-images.githubusercontent.com/124283814/231125528-35df0d50-c976-4978-81c3-bfbc4776732c.PNG)
+![prt8](https://user-images.githubusercontent.com/124283814/231125625-69413de2-e549-488e-91ee-433d8678d6f3.PNG)
+
+Step 5:
+![prt7](https://user-images.githubusercontent.com/124283814/231125707-8922cfa9-ff1f-471d-9843-4a163d2274ea.PNG)
 
