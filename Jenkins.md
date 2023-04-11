@@ -10,8 +10,8 @@ Pipeline project is better either to setup a CD pipeline or to define the deploy
 
 **1. Scripted Pipeline:** It is sequence of stages to perform CI/CD-related tasks that can be specified as code, enabling you to develop a pipeline script and add it to your code repository so you can version it. it uses groovy language to create a pipeline as a code. example:
 
-**steps** 1. create job 
- in configuration select pipeline script for scripted pipeline and write code
+**Steps 1:**  create job 
+**Step 2: ** In configuration select pipeline script for scripted pipeline and write code
 ![image](https://user-images.githubusercontent.com/124283814/231182459-869205c5-23c2-4abd-8764-77fde5b64d19.png)
 
 
