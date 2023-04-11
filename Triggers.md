@@ -112,8 +112,10 @@ Step 1: install **GitHub Integration Plugin**
 Step 2: create repository in github
 ![image](https://user-images.githubusercontent.com/124283814/231136878-d070aea7-d5c5-4156-b153-ca386299da18.png)
 
+
 Step 3: create job and configure
 ![image](https://user-images.githubusercontent.com/124283814/231137002-2928bcbd-383a-4885-9ce7-488ee99b3c71.png)
+
 
 Step 4: do commit changes
 ![image](https://user-images.githubusercontent.com/124283814/231137096-a10d0189-ef0a-4ed8-809b-56c54dadec9a.png)
@@ -130,14 +132,26 @@ Step 5: it will build automatically
 In Jenkins, pull request based triggers are a type of build trigger that allows Jenkins to automatically start a build based on pull request events in GitHub. When a pull request is created, updated or merged in a specific branch, Jenkins can detect this event and trigger a build based on the defined set of rules. 
 
 Step 1: install Plugin
-![image](https://user-images.githubusercontent.com/124283814/231131459-f6665429-7ec9-4e16-ad80-1a516d49940b.png)
+![image](https://user-images.githubusercontent.com/124283814/231137601-94ac831b-2b08-4fd5-a32e-dc97ce868297.png)
+
 
 Step 2: Configure System
-![image](https://user-images.githubusercontent.com/124283814/231131730-5be10789-324a-49b9-8733-7bfeb16dedfe.png)
+![image](https://user-images.githubusercontent.com/124283814/231137666-e9acb9a6-c2f3-40b2-8712-815bd695e95f.png)
+
 
 Step 3: create a job and Configure it 
-![image](https://user-images.githubusercontent.com/124283814/231131998-37d5ad0a-9ea0-4e57-bf58-8e36364aabe9.png)
-![image](https://user-images.githubusercontent.com/124283814/231132297-7d3c6d67-b67b-46d8-8123-d2e3b6843d1d.png)
+![image](https://user-images.githubusercontent.com/124283814/231137711-bfdfebb6-0069-4406-b89b-ee67506e812c.png)
 
+![image](https://user-images.githubusercontent.com/124283814/231137749-d987a6d0-8acf-497f-8e19-e458d9392028.png)
+
+
+Step 4: create another branch and send pull request 
+![image](https://user-images.githubusercontent.com/124283814/231137929-578c1949-b693-4fbf-a949-3d13c3e0486c.png)
+
+Step 5: results
+![image](https://user-images.githubusercontent.com/124283814/231138071-e9a73259-08e2-41f2-b5c7-8524451bf74c.png)
+
+
+![image](https://user-images.githubusercontent.com/124283814/231138113-2f7bb79d-f236-4c10-8f6a-0b9b57bf1dea.png)
 
 
