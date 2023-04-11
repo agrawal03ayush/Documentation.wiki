@@ -186,8 +186,11 @@ A Slave is a Java executable that runs on a remote machine. Following are the ch
 Step 1: Setup new EC2 instance for slave
 
 Step 2. Create Jenkins user and Install Java, Maven in Slave node
+        sudo useradd -m jenkins
+        sudo -u jenkins mkdir /home/jenkins/.ssh
 
 Step 3. upload public keys from master to slave node.
+         sudo cat ~/.ssh/id_rsa.pub(copy the output)
 
 Step 4. verify SSH connection from master to slave
 
