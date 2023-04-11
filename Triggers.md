@@ -167,3 +167,18 @@ In build trigger section, select GitHub pull request builder and give user name 
 ![image](https://user-images.githubusercontent.com/124283814/231138113-2f7bb79d-f236-4c10-8f6a-0b9b57bf1dea.png)
 
 
+## Master-Slave Configuration 
+
+In some cases, files may have different code and require multiple builds and the Jenkins server cannot handle multiple builds simultaneously for this, Master distributes the workload and allows us to run different builds on different environments each called a salve.
+
+Your main Jenkins server is the Master. The Master’s job is to handle:
+* Scheduling build jobs.
+* Dispatching builds to the slaves for the actual execution.
+* Monitor the slaves.
+* Recording and presenting the build results.
+
+A Slave is a Java executable that runs on a remote machine. Following are the characteristics of Jenkins Slaves:
+* It hears requests from the Jenkins Master instance.
+* Slaves can run on a variety of operating systems.
+* The job of a Slave is to do as they are told to, which involves executing build jobs dispatched by the Master.
+* You can configure a project to always run on a particular Slave machine, or a particular type of Slave machine, or simply let Jenkins pick the next available Slave.
