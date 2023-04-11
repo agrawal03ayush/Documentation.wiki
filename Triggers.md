@@ -49,6 +49,7 @@ Step 5: Make some changes to repository and do commit.
 
 Step 6: build will automatically start once you do commit.
 ![ct](https://user-images.githubusercontent.com/124283814/231120523-069cef13-b516-4978-b0d7-df6b6b623243.PNG)
+![ct5](https://user-images.githubusercontent.com/124283814/231120862-2d745837-2db0-4267-82a2-81bfd5b69f66.PNG)
 
 
 
