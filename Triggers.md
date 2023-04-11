@@ -31,4 +31,7 @@ predefined URL to trigger build remotely:
 
 
 ## Commit based Triggers
-In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repo.
+In Jenkins, a commit based trigger is a type of build trigger that allows Jenkins to automatically start build whenever changes are made to a version control repository.
+
+To do Commit based triggers we need 
+![ct1](https://user-images.githubusercontent.com/124283814/231080619-c8b0c02a-cc6c-4c2b-84df-5fabed56f61a.PNG)
