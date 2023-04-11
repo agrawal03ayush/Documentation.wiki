@@ -22,7 +22,8 @@ Pipeline project is better either to setup a CD pipeline or to define the deploy
 ## Jenkins_Home Directory
 The Jenkins home directory contains all the details of your Jenkins server configuration, details that you configure in the Manage Jenkins screen. These configuration details are stored in the form of a set of XML files. also it contains plugins, job details, updates.
 
-![image](https://user-images.githubusercontent.com/124283814/231183698-d5c2a051-8e73-4ba2-ab8c-e73dc1d53668.png)
+![image](https://user-images.githubusercontent.com/124283814/231183995-c7d92d72-3de8-4ac8-8fe0-629a51b932c1.png)
+
 
 
 
