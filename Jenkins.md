@@ -1,4 +1,17 @@
+ ## Pipeline
  
+pipeline is series or collection of jobs/events which are linked together in a proper sequence which will help to build cicd pipeline.
+
+A pipeline has an extensible automation server for creating simple or even complex delivery pipeline.
+
+![image](https://user-images.githubusercontent.com/128334064/231356162-2b286ebd-83f8-4211-8039-af5b4a0ef703.png)
+
+It contains a collection of states such as build, deploy, test and release. These jobs or events are interlinked with each other. Every state has 
+
+its jobs, which work in a sequence called a continuous delivery pipeline.
+
+
+
 
 ## Different Types of Jenkins CI/CD pipeline
 ### 1. Freestyle 
