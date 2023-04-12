@@ -340,6 +340,7 @@ enter Slave node ip address as Host.
       sudo cat ~/.ssh/id_rsa
 
 Make sure you copy the whole key including the below without missing anything
+
 -----BEGIN RSA PRIVATE KEY-----
 -----
 -----END RSA PRIVATE KEY-----
