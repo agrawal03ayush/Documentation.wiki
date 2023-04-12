@@ -327,8 +327,25 @@ this is to make sure master is able to connect slave node. once you are successf
 * Register slave node in Jenkins:
 
 Now to go Jenkins Master > manage Jenkins > manage nodes.
+![image](https://user-images.githubusercontent.com/124283814/231361826-f7e0dda4-63a5-4177-9264-0ae707ab2a67.png)
+
+Click on new node > give name and check permanent agent > 
+give name and no of executors as 1 > enter /home/jenkins as remote directory > 
+select launch method as Launch slaves nodes via SSH >
+enter Slave node ip address as Host.
 
 
+![image](https://user-images.githubusercontent.com/124283814/231362378-81790472-e7f6-47ab-9d09-afb8700c1379.png)
+
+      sudo cat ~/.ssh/id_rsa
+
+(Make sure you copy the whole key including the below without missing anything)
+-----BEGIN RSA PRIVATE KEY-----
+-----
+-----END RSA PRIVATE KEY-----
+
+click Save > select Host key verification strategy as "manually trusted key verification strategy" > Click Save > Click on launch agent.
+make sure it connects to agent node > Now you can kick start building the jobs, you will see Jenkins master runs jobs in slave nodes
 
 
 
