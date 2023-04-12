@@ -78,7 +78,7 @@ Follow the below steps to configure SMTP in your Jenkins instance.
 
 Go to manage Jenkins > configure systems
 
-![image](https://user-images.githubusercontent.com/128334064/231131333-ae3645fc-0c00-4f61-bd5c-0992ce6cd373.png)
+![image](https://user-images.githubusercontent.com/128334064/231347358-692d4e31-10b1-4497-96b1-743165ba3c8c.png)
 
 Scroll down and search for 'E-mail Notification'
 
@@ -104,7 +104,29 @@ You can install this plugin from the Jenkins plugging session. Before using this
 
 Goto manages Jenkins > configure systems > lookout for Extended E-mail Notification. Click on advance options and fill in the details as per the below screenshot.
 
-![image](https://user-images.githubusercontent.com/128334064/231346515-543ec93b-b6e0-4d2e-9ce1-0efaf46a9d73.png)
+![image](https://user-images.githubusercontent.com/128334064/231347069-53631373-ec80-4fb0-9f51-43eb6296cba6.png)
+
+Now goto Jenkins and create a new pipeline and paste the below code:
+
+pipeline {
+    agent any
+    stages {
+        stage('Build') {
+            steps {
+                echo "Building"
+                    }
+            }
+        }
+    post{
+        always{
+            emailext to: "catchmetejubhat@gmail.com",
+            subject: "Test Email",
+            body: "Test"
+        }
+    }
+}
+
+
 
 
 
