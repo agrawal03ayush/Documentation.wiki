@@ -339,11 +339,7 @@ enter Slave node ip address as Host.
 
       sudo cat ~/.ssh/id_rsa
 
-Make sure you copy the whole key including the below without missing anything
-
------BEGIN RSA PRIVATE KEY-----
------
------END RSA PRIVATE KEY-----
+Make sure you copy the whole key 
 
 click Save > select Host key verification strategy as "manually trusted key verification strategy" > Click Save > Click on launch agent.
 make sure it connects to agent node > Now you can kick start building the jobs, you will see Jenkins master runs jobs in slave nodes.
