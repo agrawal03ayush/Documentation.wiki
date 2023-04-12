@@ -176,6 +176,11 @@ pipeline {
 
 ![image](https://user-images.githubusercontent.com/128334064/231352019-b2e6bd05-fa93-4767-9196-e3a3ab25c0ea.png)
 
+Email that is being sent is 
+
+![image](https://user-images.githubusercontent.com/128334064/231352219-c2341788-20bd-4a7e-ba6d-94df6df91277.png)
+
+
 
 
 
