@@ -109,23 +109,70 @@ Goto manages Jenkins > configure systems > lookout for Extended E-mail Notificat
 Now goto Jenkins and create a new pipeline and paste the below code:
 
 pipeline {
-    agent any
-    stages {
-        stage('Build') {
-            steps {
-                echo "Building"
-                    }
-            }
-        }
-    post{
-        always{
-            emailext to: "catchmetejubhat@gmail.com",
-            subject: "Test Email",
-            body: "Test"
-        }
-    }
-}
 
+    agent any
+
+    stages {
+
+        stage('Clone') {
+
+            steps {
+
+                echo "clone"
+
+                    }
+
+            }
+
+            stage('Build') {
+
+            steps {
+
+                echo "build"
+
+                    }
+
+            }
+
+            stage('Test') {
+
+            steps {
+
+                echo "test"
+
+                    }
+
+            }
+
+            stage('Deploy') {
+
+            steps {
+
+                echo "deploy"
+
+                    }
+
+            }
+
+        }
+
+    post{
+
+        always{
+
+            emailext to: "catchmetejubhat@gmail.com",
+
+            subject: "Test Email",
+
+            body: "Test",
+
+            attachLog: true
+
+        }
+
+    }
+
+}
 
 
 
