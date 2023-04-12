@@ -320,6 +320,13 @@ Once you pasted the public keys in the above file in Slave, come out of the file
 
       ssh jenkins@slave_node_ip
 
+![image](https://user-images.githubusercontent.com/124283814/231361537-b3af7457-0f3d-4765-92f9-c63e3b810c8a.png)
+
+this is to make sure master is able to connect slave node. once you are successfully logged into slave, type exit to come out of slave.
+
+* Register slave node in Jenkins:
+
+Now to go Jenkins Master > manage Jenkins > manage nodes.
 
 
 
