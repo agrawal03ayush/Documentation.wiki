@@ -98,6 +98,15 @@ After all the above steps click the option test configuration by sending test-em
 
 plugin called the [Mailer plugin](https://plugins.jenkins.io/mailer/), which will help you to send emails via Jenkins.
 
+![image](https://user-images.githubusercontent.com/128334064/231341679-b52edc13-fd58-4b69-8aba-42d8f7880bcc.png)
+
+You can install this plugin from the Jenkins plugging session. Before using this plugin make sure SMTP is configured in your Jenkins instance.
+
+Goto manages Jenkins > configure systems > lookout for Extended E-mail Notification. Click on advance options and fill in the details as per the below screenshot.
+
+![image](https://user-images.githubusercontent.com/128334064/231346515-543ec93b-b6e0-4d2e-9ce1-0efaf46a9d73.png)
+
+
 
 
 
