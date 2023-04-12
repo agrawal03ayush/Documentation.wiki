@@ -6,9 +6,44 @@ A pipeline has an extensible automation server for creating simple or even compl
 
 ![image](https://user-images.githubusercontent.com/128334064/231356162-2b286ebd-83f8-4211-8039-af5b4a0ef703.png)
 
+### Jenkins pipeline stages
+
 It contains a collection of states such as build, deploy, test and release. These jobs or events are interlinked with each other. Every state has 
 
 its jobs, which work in a sequence called a continuous delivery pipeline.
+
+Jenkins multiple stages pipeline :
+
+pipeline {
+
+    agent any
+
+    stages {
+
+        stage('build') {
+
+            steps{
+
+                echo "Building"
+
+                   }
+
+             }
+
+         stage('deploy'){
+                
+               steps{
+                   
+                    echo " deploying"
+
+                   }
+
+             }
+
+
+      }
+
+}
 
 
 
