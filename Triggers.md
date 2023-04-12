@@ -178,7 +178,8 @@ pipeline {
 
 Email that is being sent is 
 
-![image](https://user-images.githubusercontent.com/128334064/231352219-c2341788-20bd-4a7e-ba6d-94df6df91277.png)
+![image](https://user-images.githubusercontent.com/128334064/231353247-18e655ce-2472-4564-accd-629e69b25a6c.png)
+
 
 
 
