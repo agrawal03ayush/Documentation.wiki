@@ -292,4 +292,41 @@ Step 6. Run build jobs in Jenkins slave.
 
       sudo apt-get install maven –y
 
+* Create User as jenkins
+
+      sudo useradd -m jenkins
+      sudo -u jenkins mkdir /home/jenkins/.ssh
+
+![image](https://user-images.githubusercontent.com/124283814/231360909-984a660a-dba7-4abd-9bda-d9cfc1cebdbe.png)
+
+* Add SSH Keys from Master to Slave 
+
+Execute the below command in Jenkins master EC2.
+
+      sudo cat ~/.ssh/id_rsa.pub
+
+Copy the output of the above command:
+
+![image](https://user-images.githubusercontent.com/124283814/231361062-ac239dee-1bdf-4fef-9d34-68caf2f695c9.png)
+
+* Now Login to Slave node and execute the below command
+
+       sudo -u jenkins vi /home/jenkins/.ssh/authorized_keys
+
+This will be empty file, now copy the public keys from master into above file.
+Once you pasted the public keys in the above file in Slave, come out of the file by entering :wq!
+
+* Now go into master node
+
+      ssh jenkins@slave_node_ip
+
+
+
+
+
+
+
+
+      
+       
 
