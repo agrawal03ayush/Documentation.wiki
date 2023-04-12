@@ -8,9 +8,9 @@ A pipeline has an extensible automation server for creating simple or even compl
 
 ### Jenkins pipeline stages
 
-It contains a collection of states such as build, deploy, test and release. These jobs or events are interlinked with each other. Every state has 
+It contains a collection of states such as build, deploy, test and release. These jobs or events are interlinked with each other. 
 
-its jobs, which work in a sequence called a continuous delivery pipeline.
+Every state has its jobs, which work in a sequence called a continuous delivery pipeline.
 
 Jenkins multiple stages pipeline :
 
