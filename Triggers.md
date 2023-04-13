@@ -344,6 +344,9 @@ Make sure you copy the whole key
 click Save > select Host key verification strategy as "manually trusted key verification strategy" > Click Save > Click on launch agent.
 make sure it connects to agent node > Now you can kick start building the jobs, you will see Jenkins master runs jobs in slave nodes.
 
+![image](https://user-images.githubusercontent.com/124283814/231643560-79eec72f-deac-439f-b220-f95783bf82e5.png)
+
+
 
 
 
