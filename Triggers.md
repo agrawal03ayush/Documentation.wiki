@@ -63,6 +63,23 @@ be executed when any code changes will be detected during that time duration.
 
 ### GitHub hook trigger for GITScm polling
 
+GitHub webhooks in Jenkins is used to trigger our build whenever a developer commits something on the master branch.
+
+Let’s see how to add build a Webhook in GitHub and then add this webhook in Jenkins.
+
+Steps:-
+
+* Go to the project repository.
+
+* Go to settings on the right corner.
+
+* Click on webhooks.
+
+* Click Add webhooks.
+
+* Write the Payload URL
+
+
 
 ## Jenkins pipeline email notification:
 
