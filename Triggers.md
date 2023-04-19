@@ -79,6 +79,19 @@ Steps:-
 
 * Write the Payload URL
 
+![image](https://user-images.githubusercontent.com/128334064/232948981-ff968427-2243-467f-9821-2715f79813ca.png)
+
+Now go to Jenkins Pipeline and select GitHub hook trigger for GITScm polling.
+
+![image](https://user-images.githubusercontent.com/128334064/232949054-25f05f54-0b6f-450e-96b9-b164ad4e7266.png)
+
+
+
+
+
+
+![image](https://user-images.githubusercontent.com/128334064/232948823-4e19d628-9656-4705-add3-2f363c26b363.png)
+
 
 
 ## Jenkins pipeline email notification:
